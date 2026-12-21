@@ -24,5 +24,4 @@ client.on("interactionCreate", interaction => {
         require(`./commands/${interaction.commandName}.js`).execute(interaction);
     }
 });
-
-client.login(config.discord.bot_token);
+client.login(process.env.BOT_TOKEN || config.discord.bot_token);
